@@ -7,15 +7,6 @@
   height="300"
 />
 </a>
-GitHub Stats
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sxrgxs"/>
-Thanks for visiting my profile!
-
-My skills:
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat)
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
