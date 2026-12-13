@@ -7,16 +7,9 @@
   height="300"
 />
 </a>
-
-  GitHub Stats
-
-<div align="center">   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sxrgxs&layout=compact&theme=tokyonight&hide_border=true" /> </div>
-
-<div align="center">   <i>"Great things are done by a series of small things brought together."</i>
-
+GitHub Stats
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sxrgxs"/>
 Thanks for visiting my profile!
-
-</div>
 
 My skills:
 
