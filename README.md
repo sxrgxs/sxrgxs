@@ -8,6 +8,16 @@
 />
 </a>
 
+  GitHub Stats
+
+<div align="center">   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sxrgxs&layout=compact&theme=tokyonight&hide_border=true" /> </div>
+
+<div align="center">   <i>"Great things are done by a series of small things brought together."</i>
+
+Thanks for visiting my profile!
+
+</div>
+
 My skills:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
